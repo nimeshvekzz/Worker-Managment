@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "279009032989",
+    "project_id": "construction-worker-app-8deca",
+    "storage_bucket": "construction-worker-app-8deca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:279009032989:android:39bab0f4b5cb406132bff4",
+        "android_client_info": {
+          "package_name": "com.example.smart_construction_worker_management_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNg8EyBibJ52v8lGAzITQwCNEHgQeDYrM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
